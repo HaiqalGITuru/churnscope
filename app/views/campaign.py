@@ -72,13 +72,13 @@ with right:
     with st.container(border=True):
         st.markdown("#### Strategies compared")
         show = strat.sort_values("profit", ascending=False)
-        fig = px.bar(show, x="profit", y="strategy", orientation="h", text_auto="$,.0f")
+        fig = px.bar(show, x="profit", y="strategy", orientation="h", text_auto="$.3s")
         fig.update_traces(textposition="outside", cliponaxis=False)
         fig.update_traces(marker_color=[ui.GREEN if s.startswith("Model") else ui.TEAL if s.startswith("Rule")
                                         else "#B8C4C8" for s in show["strategy"]], marker_cornerradius=4)
         fig.update_yaxes(title=None, autorange="reversed")
         fig.update_xaxes(title=None, tickprefix="$", range=[min(0, show["profit"].min() * 1.2),
-                                                           show["profit"].max() * 1.3])
+                                                           show["profit"].max() * 1.45])
         ui.chart(ui.style_fig(fig, 380))
 
 with st.container(border=True):

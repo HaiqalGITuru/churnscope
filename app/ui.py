@@ -47,6 +47,7 @@ CSS = f"""
          box-shadow: 0 1px 2px rgba(16,24,40,.04); border-left: 5px solid var(--accent); }}
   .kpi .label {{ color: {MUTED}; font-size: .8rem; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }}
   .kpi .value {{ color: {TEAL_D}; font-size: 1.95rem; font-weight: 800; line-height: 1.15; margin-top: 4px; }}
+  .kpi .value .unit {{ font-size: 1rem; font-weight: 600; color: {MUTED}; margin-left: 2px; }}
   .kpi .sub {{ color: {MUTED}; font-size: .85rem; margin-top: 2px; }}
 
   .callout {{ background: #FFF3EE; border: 1px solid #FFD2C4; border-left: 5px solid {CORAL}; border-radius: 12px;
@@ -124,9 +125,10 @@ def hero(title: str, subtitle: str, tag: str = "") -> None:
       <div>{t}<h1>{escape(title)}</h1><p>{subtitle}</p></div></div>""", unsafe_allow_html=True)
 
 
-def kpi(col, label, value, sub, accent=TEAL) -> None:
+def kpi(col, label, value, sub, accent=TEAL, unit: str = "") -> None:
+    unit_html = f'<span class="unit">{escape(unit)}</span>' if unit else ""
     col.markdown(f"""<div class="kpi" style="--accent:{accent}"><div class="label">{escape(label)}</div>
-      <div class="value">{escape(value)}</div><div class="sub">{escape(sub)}</div></div>""", unsafe_allow_html=True)
+      <div class="value">{escape(value)}{unit_html}</div><div class="sub">{escape(sub)}</div></div>""", unsafe_allow_html=True)
 
 
 def pill(text: str, color: str) -> str:

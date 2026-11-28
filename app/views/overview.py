@@ -14,8 +14,8 @@ ui.hero("Customer churn & retention ROI",
 
 c1, c2, c3, c4 = st.columns(4)
 ui.kpi(c1, "Customers", f"{eda['n_customers']:,}", f"{eda['churn_rate']:.1%} churned last period", ui.TEAL)
-ui.kpi(c2, "Revenue at stake", ui.money(eda["monthly_revenue_lost_to_churn"]) + "/mo",
-       f"{eda['monthly_revenue_lost_to_churn'] / eda['monthly_revenue']:.0%} of monthly revenue", ui.CORAL)
+ui.kpi(c2, "Revenue at stake", ui.money(eda["monthly_revenue_lost_to_churn"]),
+       f"{eda['monthly_revenue_lost_to_churn'] / eda['monthly_revenue']:.0%} of monthly revenue", ui.CORAL, unit="/mo")
 ui.kpi(c3, "Model ROC-AUC", f"{m['test'][best]['roc_auc']:.3f}", f"{best} · held-out test set", ui.AMBER)
 ui.kpi(c4, "Campaign profit", ui.money(h["profit_full_base"]),
        f"ROI {h['roi']:.0%} · whole customer base, est.", ui.GREEN)
