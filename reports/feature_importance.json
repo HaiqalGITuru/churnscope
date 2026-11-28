@@ -1,0 +1,366 @@
+{
+  "permutation_roc_auc": [
+    {
+      "feature": "tenure",
+      "mean": 0.05887571365832235,
+      "std": 0.0029316365462078737
+    },
+    {
+      "feature": "Contract",
+      "mean": 0.04084463561445665,
+      "std": 0.004848654519101563
+    },
+    {
+      "feature": "InternetService",
+      "mean": 0.0206396445271126,
+      "std": 0.005855252109113151
+    },
+    {
+      "feature": "tenure_group",
+      "mean": 0.014115967862771006,
+      "std": 0.0021210418122789127
+    },
+    {
+      "feature": "MonthlyCharges",
+      "mean": 0.009665710816606032,
+      "std": 0.0026159868841262946
+    },
+    {
+      "feature": "OnlineSecurity",
+      "mean": 0.0033313957994264842,
+      "std": 0.0009676465745784601
+    },
+    {
+      "feature": "TechSupport",
+      "mean": 0.003322224805600882,
+      "std": 0.0009692604252658286
+    },
+    {
+      "feature": "MultipleLines",
+      "mean": 0.0027347645250459076,
+      "std": 0.001350745577445003
+    },
+    {
+      "feature": "PaperlessBilling",
+      "mean": 0.0024928311245446698,
+      "std": 0.0014866429369495776
+    },
+    {
+      "feature": "PaymentMethod",
+      "mean": 0.002057661009067713,
+      "std": 0.0011376302743600938
+    },
+    {
+      "feature": "StreamingMovies",
+      "mean": 0.0012112170296314172,
+      "std": 0.0011722817123377687
+    },
+    {
+      "feature": "SeniorCitizen",
+      "mean": 0.0011999793329717234,
+      "std": 0.00036115317877450205
+    },
+    {
+      "feature": "StreamingTV",
+      "mean": 0.0011244155106048038,
+      "std": 0.0014364494483458962
+    },
+    {
+      "feature": "OnlineBackup",
+      "mean": 0.0011179570642486536,
+      "std": 0.001163035219424334
+    },
+    {
+      "feature": "PhoneService",
+      "mean": 0.0005602056369320207,
+      "std": 0.000388161996548742
+    },
+    {
+      "feature": "avg_monthly_spend",
+      "mean": 0.0005184840734713259,
+      "std": 0.001456268174255086
+    },
+    {
+      "feature": "n_services",
+      "mean": 0.0005173215531272257,
+      "std": 0.0009055154993468634
+    },
+    {
+      "feature": "DeviceProtection",
+      "mean": 0.0004775375235733348,
+      "std": 0.0006268873048705972
+    },
+    {
+      "feature": "Dependents",
+      "mean": 0.00032305148673438254,
+      "std": 0.0007846096286140087
+    },
+    {
+      "feature": "gender",
+      "mean": -4.6888320545579455e-05,
+      "std": 8.339162341250943e-05
+    },
+    {
+      "feature": "Partner",
+      "mean": -9.132243147584873e-05,
+      "std": 0.00020567331837337825
+    },
+    {
+      "feature": "auto_payment",
+      "mean": -0.00031465550647131747,
+      "std": 0.00040482712259514223
+    },
+    {
+      "feature": "TotalCharges",
+      "mean": -0.0003469477382520458,
+      "std": 0.00018904983428130655
+    }
+  ],
+  "logistic_coefficients": [
+    {
+      "feature": "Contract_Two year",
+      "coef": -0.7716104251386301,
+      "odds_ratio": 0.46226802050938176
+    },
+    {
+      "feature": "Contract_Month-to-month",
+      "coef": 0.7430062782694133,
+      "odds_ratio": 2.102245960611533
+    },
+    {
+      "feature": "tenure",
+      "coef": -0.6740394221450193,
+      "odds_ratio": 0.5096457399669514
+    },
+    {
+      "feature": "InternetService_Fiber optic",
+      "coef": 0.5730785406897357,
+      "odds_ratio": 1.7737191214055597
+    },
+    {
+      "feature": "tenure_group_0-6 mo",
+      "coef": 0.5144093207470736,
+      "odds_ratio": 1.6726502101680343
+    },
+    {
+      "feature": "InternetService_DSL",
+      "coef": -0.4589861051698862,
+      "odds_ratio": 0.6319240253154712
+    },
+    {
+      "feature": "PaperlessBilling",
+      "coef": 0.3863714858701188,
+      "odds_ratio": 1.4716312595024004
+    },
+    {
+      "feature": "MonthlyCharges",
+      "coef": -0.27278122161414736,
+      "odds_ratio": 0.76125931649629
+    },
+    {
+      "feature": "OnlineSecurity_No",
+      "coef": 0.25739946761369475,
+      "odds_ratio": 1.2935617595927122
+    },
+    {
+      "feature": "tenure_group_13-24 mo",
+      "coef": -0.2411046888839125,
+      "odds_ratio": 0.7857593618117155
+    },
+    {
+      "feature": "TechSupport_No",
+      "coef": 0.23243909083063574,
+      "odds_ratio": 1.261673596527807
+    },
+    {
+      "feature": "tenure_group_25-48 mo",
+      "coef": -0.2283715150400519,
+      "odds_ratio": 0.7958285426342699
+    },
+    {
+      "feature": "MultipleLines_No",
+      "coef": -0.22653915194100754,
+      "odds_ratio": 0.79728812632422
+    },
+    {
+      "feature": "PaymentMethod_Electronic check",
+      "coef": 0.21065349943755404,
+      "odds_ratio": 1.2344845313606512
+    },
+    {
+      "feature": "StreamingMovies_Yes",
+      "coef": 0.2038664870172853,
+      "odds_ratio": 1.2261344376613803
+    },
+    {
+      "feature": "Dependents",
+      "coef": -0.19939971864613654,
+      "odds_ratio": 0.8192223694221892
+    },
+    {
+      "feature": "StreamingTV_Yes",
+      "coef": 0.19774652493035766,
+      "odds_ratio": 1.2186534563995988
+    },
+    {
+      "feature": "SeniorCitizen",
+      "coef": 0.1564719874352189,
+      "odds_ratio": 1.1693780045831241
+    },
+    {
+      "feature": "OnlineBackup_No",
+      "coef": 0.1504598913716053,
+      "odds_ratio": 1.1623686831546003
+    },
+    {
+      "feature": "OnlineSecurity_Yes",
+      "coef": -0.14330703209383108,
+      "odds_ratio": 0.8664879884285911
+    },
+    {
+      "feature": "avg_monthly_spend",
+      "coef": 0.13799284324500025,
+      "odds_ratio": 1.1479673345238188
+    },
+    {
+      "feature": "n_services",
+      "coef": 0.11996596313913983,
+      "odds_ratio": 1.1274584757790178
+    },
+    {
+      "feature": "TechSupport_Yes",
+      "coef": -0.11834665531079379,
+      "odds_ratio": 0.8883880347993873
+    },
+    {
+      "feature": "InternetService_No",
+      "coef": -0.11817176662292289,
+      "odds_ratio": 0.8885434174040474
+    },
+    {
+      "feature": "OnlineSecurity_No internet service",
+      "coef": -0.11817176662292289,
+      "odds_ratio": 0.8885434174040474
+    },
+    {
+      "feature": "OnlineBackup_No internet service",
+      "coef": -0.11817176662292289,
+      "odds_ratio": 0.8885434174040474
+    },
+    {
+      "feature": "DeviceProtection_No internet service",
+      "coef": -0.11817176662292289,
+      "odds_ratio": 0.8885434174040474
+    },
+    {
+      "feature": "TechSupport_No internet service",
+      "coef": -0.11817176662292289,
+      "odds_ratio": 0.8885434174040474
+    },
+    {
+      "feature": "StreamingTV_No internet service",
+      "coef": -0.11817176662292289,
+      "odds_ratio": 0.8885434174040474
+    },
+    {
+      "feature": "StreamingMovies_No internet service",
+      "coef": -0.11817176662292289,
+      "odds_ratio": 0.8885434174040474
+    },
+    {
+      "feature": "PhoneService",
+      "coef": -0.11709518591527529,
+      "odds_ratio": 0.8895005212124373
+    },
+    {
+      "feature": "MultipleLines_No phone service",
+      "coef": 0.11301585481220387,
+      "odds_ratio": 1.1196496846433448
+    },
+    {
+      "feature": "PaymentMethod_Mailed check",
+      "coef": -0.11045301448583149,
+      "odds_ratio": 0.8954284013649496
+    },
+    {
+      "feature": "MultipleLines_Yes",
+      "coef": 0.10944396602569292,
+      "odds_ratio": 1.1156575544568987
+    },
+    {
+      "feature": "auto_payment",
+      "coef": -0.10427981605481128,
+      "odds_ratio": 0.9009731553923233
+    },
+    {
+      "feature": "tenure_group_7-12 mo",
+      "coef": -0.0913919077716534,
+      "odds_ratio": 0.9126599622695203
+    },
+    {
+      "feature": "StreamingMovies_No",
+      "coef": -0.089774051497455,
+      "odds_ratio": 0.9141377099850657
+    },
+    {
+      "feature": "StreamingTV_No",
+      "coef": -0.08365408941050026,
+      "odds_ratio": 0.9197493521161443
+    },
+    {
+      "feature": "PaymentMethod_Credit card (automatic)",
+      "coef": -0.0656741229092652,
+      "odds_ratio": 0.9364359776062408
+    },
+    {
+      "feature": "DeviceProtection_No",
+      "coef": 0.06271636342408732,
+      "odds_ratio": 1.0647248015018693
+    },
+    {
+      "feature": "DeviceProtection_Yes",
+      "coef": 0.05137607209576308,
+      "odds_ratio": 1.0527187169835595
+    },
+    {
+      "feature": "tenure_group_49+ mo",
+      "coef": 0.042379459845469605,
+      "odds_ratio": 1.0432902904210792
+    },
+    {
+      "feature": "PaymentMethod_Bank transfer (automatic)",
+      "coef": -0.038605693145550436,
+      "odds_ratio": 0.9621300088185708
+    },
+    {
+      "feature": "OnlineBackup_Yes",
+      "coef": -0.03636745585175594,
+      "odds_ratio": 0.9642858958791675
+    },
+    {
+      "feature": "Partner",
+      "coef": 0.0357674440873702,
+      "odds_ratio": 1.0364147940746287
+    },
+    {
+      "feature": "TotalCharges",
+      "coef": 0.032597269293831395,
+      "odds_ratio": 1.0331343805083508
+    },
+    {
+      "feature": "Contract_One year",
+      "coef": 0.024524815766104546,
+      "odds_ratio": 1.0248280226841535
+    },
+    {
+      "feature": "gender_Female",
+      "coef": -0.013637087972234922,
+      "odds_ratio": 0.9864554758671382
+    },
+    {
+      "feature": "gender_Male",
+      "coef": 0.009557756869143183,
+      "odds_ratio": 1.0096035780936896
+    }
+  ]
+}

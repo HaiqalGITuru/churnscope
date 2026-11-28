@@ -1,0 +1,215 @@
+{
+  "n_customers": 7043,
+  "n_features_raw": 19,
+  "churn_rate": 0.2654,
+  "n_churned": 1869,
+  "missing_total_charges_fixed": 11,
+  "monthly_revenue": 456116.6,
+  "monthly_revenue_lost_to_churn": 139130.85,
+  "numeric_summary": {
+    "tenure": {
+      "count": 7043.0,
+      "mean": 32.37,
+      "std": 24.56,
+      "min": 0.0,
+      "25%": 9.0,
+      "50%": 29.0,
+      "75%": 55.0,
+      "max": 72.0
+    },
+    "MonthlyCharges": {
+      "count": 7043.0,
+      "mean": 64.76,
+      "std": 30.09,
+      "min": 18.25,
+      "25%": 35.5,
+      "50%": 70.35,
+      "75%": 89.85,
+      "max": 118.75
+    },
+    "TotalCharges": {
+      "count": 7043.0,
+      "mean": 2279.73,
+      "std": 2266.79,
+      "min": 0.0,
+      "25%": 398.55,
+      "50%": 1394.55,
+      "75%": 3786.6,
+      "max": 8684.8
+    }
+  },
+  "churn_by": {
+    "Contract": {
+      "Month-to-month": {
+        "churn_rate": 0.4271,
+        "customers": 3875
+      },
+      "One year": {
+        "churn_rate": 0.1127,
+        "customers": 1473
+      },
+      "Two year": {
+        "churn_rate": 0.0283,
+        "customers": 1695
+      }
+    },
+    "tenure_group": {
+      "0-6 mo": {
+        "churn_rate": 0.5294,
+        "customers": 1481
+      },
+      "13-24 mo": {
+        "churn_rate": 0.2871,
+        "customers": 1024
+      },
+      "25-48 mo": {
+        "churn_rate": 0.2039,
+        "customers": 1594
+      },
+      "49+ mo": {
+        "churn_rate": 0.0951,
+        "customers": 2239
+      },
+      "7-12 mo": {
+        "churn_rate": 0.3589,
+        "customers": 705
+      }
+    },
+    "InternetService": {
+      "DSL": {
+        "churn_rate": 0.1896,
+        "customers": 2421
+      },
+      "Fiber optic": {
+        "churn_rate": 0.4189,
+        "customers": 3096
+      },
+      "No": {
+        "churn_rate": 0.074,
+        "customers": 1526
+      }
+    },
+    "PaymentMethod": {
+      "Bank transfer (automatic)": {
+        "churn_rate": 0.1671,
+        "customers": 1544
+      },
+      "Credit card (automatic)": {
+        "churn_rate": 0.1524,
+        "customers": 1522
+      },
+      "Electronic check": {
+        "churn_rate": 0.4529,
+        "customers": 2365
+      },
+      "Mailed check": {
+        "churn_rate": 0.1911,
+        "customers": 1612
+      }
+    },
+    "TechSupport": {
+      "No": {
+        "churn_rate": 0.4164,
+        "customers": 3473
+      },
+      "No internet service": {
+        "churn_rate": 0.074,
+        "customers": 1526
+      },
+      "Yes": {
+        "churn_rate": 0.1517,
+        "customers": 2044
+      }
+    },
+    "OnlineSecurity": {
+      "No": {
+        "churn_rate": 0.4177,
+        "customers": 3498
+      },
+      "No internet service": {
+        "churn_rate": 0.074,
+        "customers": 1526
+      },
+      "Yes": {
+        "churn_rate": 0.1461,
+        "customers": 2019
+      }
+    },
+    "SeniorCitizen": {
+      "0": {
+        "churn_rate": 0.2361,
+        "customers": 5901
+      },
+      "1": {
+        "churn_rate": 0.4168,
+        "customers": 1142
+      }
+    },
+    "PaperlessBilling": {
+      "0": {
+        "churn_rate": 0.1633,
+        "customers": 2872
+      },
+      "1": {
+        "churn_rate": 0.3357,
+        "customers": 4171
+      }
+    },
+    "n_services": {
+      "1": {
+        "churn_rate": 0.1092,
+        "customers": 1264
+      },
+      "2": {
+        "churn_rate": 0.3097,
+        "customers": 859
+      },
+      "3": {
+        "churn_rate": 0.4492,
+        "customers": 846
+      },
+      "4": {
+        "churn_rate": 0.3648,
+        "customers": 965
+      },
+      "5": {
+        "churn_rate": 0.3134,
+        "customers": 922
+      },
+      "6": {
+        "churn_rate": 0.2555,
+        "customers": 908
+      },
+      "7": {
+        "churn_rate": 0.2249,
+        "customers": 676
+      },
+      "8": {
+        "churn_rate": 0.1241,
+        "customers": 395
+      },
+      "9": {
+        "churn_rate": 0.0529,
+        "customers": 208
+      }
+    },
+    "gender": {
+      "Female": {
+        "churn_rate": 0.2692,
+        "customers": 3488
+      },
+      "Male": {
+        "churn_rate": 0.2616,
+        "customers": 3555
+      }
+    }
+  },
+  "monthly_charges_by_churn": {
+    "0": 64.43,
+    "1": 79.65
+  },
+  "tenure_by_churn": {
+    "0": 38.0,
+    "1": 10.0
+  }
+}
