@@ -46,7 +46,7 @@ CSS = f"""
   .kpi {{ background: #fff; border: 1px solid {LINE}; border-radius: 14px; padding: 16px 18px; height: 100%;
          box-shadow: 0 1px 2px rgba(16,24,40,.04); border-left: 5px solid var(--accent); }}
   .kpi .label {{ color: {MUTED}; font-size: .8rem; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }}
-  .kpi .value {{ color: {TEAL_D}; font-size: 1.95rem; font-weight: 800; line-height: 1.15; margin-top: 4px; }}
+  .kpi .value {{ color: {TEAL_D}; font-size: 1.95rem; white-space: nowrap; font-weight: 800; line-height: 1.15; margin-top: 4px; }}
   .kpi .value .unit {{ font-size: 1rem; font-weight: 600; color: {MUTED}; margin-left: 2px; }}
   .kpi .sub {{ color: {MUTED}; font-size: .85rem; margin-top: 2px; }}
 
